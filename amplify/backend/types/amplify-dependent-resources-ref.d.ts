@@ -1,6 +1,7 @@
 export type AmplifyDependentResourcesAttributes = {
   "api": {
     "reactamplified": {
+      "DataSourceMappingOutput": "string",
       "GraphQLAPIEndpointOutput": "string",
       "GraphQLAPIIdOutput": "string",
       "GraphQLAPIKeyOutput": "string"

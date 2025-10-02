@@ -25,5 +25,32 @@
         }
       }
     }
+  },
+  "migrate": {
+    "awscloudformation": {
+      "AuthRoleName": "amplify-reactamplified-migrate-2fc30-authRole",
+      "UnauthRoleArn": "arn:aws:iam::768972016120:role/amplify-reactamplified-migrate-2fc30-unauthRole",
+      "AuthRoleArn": "arn:aws:iam::768972016120:role/amplify-reactamplified-migrate-2fc30-authRole",
+      "Region": "us-east-1",
+      "DeploymentBucketName": "amplify-reactamplified-migrate-2fc30-deployment",
+      "UnauthRoleName": "amplify-reactamplified-migrate-2fc30-unauthRole",
+      "StackName": "amplify-reactamplified-migrate-2fc30",
+      "StackId": "arn:aws:cloudformation:us-east-1:768972016120:stack/amplify-reactamplified-migrate-2fc30/3cbd66b0-9e3b-11f0-9d6a-0afff19cccbb",
+      "AmplifyAppId": "dgjcqlyuwglv1"
+    },
+    "categories": {
+      "auth": {
+        "reactamplifiedf5d3444d": {}
+      },
+      "hosting": {
+        "amplifyhosting": {
+          "appId": "dgjcqlyuwglv1",
+          "type": "manual"
+        }
+      },
+      "api": {
+        "reactamplified": {}
+      }
+    }
   }
 }
